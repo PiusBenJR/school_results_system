@@ -1,0 +1,3 @@
+<?php require_login(); ?>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title??'School Results')?></title><link rel="stylesheet" href="assets/style.css"></head>
+<body><aside class="sidebar"><h2>🎓 SCHOOL</h2><a href="index.php">Dashboard</a><a href="students.php">Students</a><a href="subjects.php">Subjects</a><a href="exams.php">Exams</a><a href="marks.php">Enter Marks</a><a href="results.php">Results</a><a href="top10.php">Top 10 / Weakest</a><a href="reports.php">Reports</a><a href="logout.php">Logout</a></aside><main class="main"><div class="topbar"><b><?=e($title??'School Results')?></b><span>👤 <?=e($_SESSION['username'])?></span></div>

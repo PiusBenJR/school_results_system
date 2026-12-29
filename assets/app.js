@@ -1,0 +1,1 @@
+function filterTable(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#data tr').forEach((r,i)=>{if(i===0)return;r.style.display=r.innerText.toLowerCase().includes(q)?'':'none';});}
